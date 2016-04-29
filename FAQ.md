@@ -1,4 +1,5 @@
 + <a name="faq_latestfw" />**Q:** 我的固件版本是最新的, 我的设备能破解么？ 
+
   **A:** 正常的回答是不行的，不过只要你有兼容的游戏，最新版本（10.7.0）是可以破解的。
 
 + <a name="faq_updatecfw" />**Q:** 我怎么更新CakesFW和Luma3DS？  

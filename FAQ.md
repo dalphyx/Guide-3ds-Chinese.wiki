@@ -11,7 +11,7 @@
     **A:** 不需要。 arm9loaderhax是一种更加高级的加载hax的方式，他能在设备启动初期就运行，并且带来很多可能性，比如加载真实的自制固件。
 
 + <a name="faq_need" />**Q:** 我需要准备什么来完成此指南   
-  **A:** 本指南能完全使用免费软件和**(如果你的系统版本是10.6.0或10.7.0)**一个兼容游戏比如**([Ocarina of Time 3D](http://www.nintendo.com/games/detail/the-legend-of-zelda-ocarina-of-time-3d-3ds)加上[PowerSaves Pro](http://www.amazon.com/dp/B00IVJ1M7M/)或已破解的3DS两个中的一个)**或**([Cubic Ninja](http://www.amazon.com/dp/B004SG211I) (不需要额外操作就能使用))**或者**([Pokemon Super Mystery Dungeon](http://www.amazon.com/dp/B00YC7DZP4)加上[PowerSaves Pro](http://www.amazon.com/dp/B00IVJ1M7M/)或已破解的3DS两个中的一个)**来完成。
+  **A:** 本指南能完全使用免费软件和**(如果你的系统版本是10.6.0或10.7.0)**一个兼容游戏比如**([Ocarina of Time 3D](http://www.nintendo.com/games/detail/the-legend-of-zelda-ocarina-of-time-3d-3ds)加上[PowerSaves Pro](http://www.amazon.com/dp/B00IVJ1M7M/)或已破解的3DS两个中的一个)**或**([Cubic Ninja](http://www.amazon.com/dp/B004SG211I) (不需要额外操作就能使用))**或者**([Pokemon Super Mystery Dungeon](http://www.amazon.com/dp/B00YC7DZP4)加上[PowerSaves Pro](http://www.amazon.com/dp/B00IVJ1M7M/)或已破解的3DS两个中的一个)**来完成。   
     **注意: 如果你使借助游戏来破解，在10.6.0/10.7.0你必须使用游戏进入HomeBrew Launcher（HBL）而不是使用browserhax或menuhax。 当完成最初的9.2.0降级后，你就不再需要游戏来完成剩下的步骤了。**
 
 + <a name="faq_risky" />**Q:** *How risky is hacking my console?*    

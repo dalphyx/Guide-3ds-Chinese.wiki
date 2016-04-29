@@ -8,7 +8,7 @@
 
 本指南适用于欧版美版日版的10.7.0及以下的New 3DS, Old 3DS和2DS。
 
-本指南使用arm9loaderhax，一种能让我们获得毫秒级的启动时间和接近对系统拥有完全控制权的最新最好的自制固件。arm9loaderhax的效果和Wii平台的BootMii的效果类似。使用arm9loaderhax的好处有很多，所以建议在那些依赖旧软件的系统上使用本指南（比如menuhax或rxTools）。（我们在9.2.0的升级指南中使用rxTools因为其他工具不自己非常旧的软件版本。）
+本指南使用arm9loaderhax，一种能让我们获得毫秒级的启动时间和接近对系统拥有完全控制权的最新最好的自制固件。arm9loaderhax的效果和Wii平台的BootMii的效果类似。使用arm9loaderhax的好处有很多，所以建议在那些依赖旧软件的系统上使用本指南（比如menuhax或rxTools）。（我们在9.2.0的升级指南中使用rxTools因为其他工具不支持非常旧的软件版本。）
 
 本指南会带你进行以下步骤：
 

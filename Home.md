@@ -2,8 +2,7 @@
 
 **在阅读这指南之前，你必须知道3DS破解的风险：每次你修改了你的系统，都有潜在的变砖可能性。虽然变砖概率很小，但还是有可能变砖，所以请确保你完全遵循指南来操作。**
 
-This guide is designed to help a user take a completely unmodified 3DS from full stock
-firmware to arm9loaderhax powered custom firmware (which allows almost full control of the device for things such as installing software to the home menu).
+本指南是用来帮助用户来让完全没修改的3DS从使用完整原生固件变为使用基于arm9loaderhax的自制固件（自制固件几乎允许对设备拥有完全的控制权，能做到比如安装软件到桌面菜单等等）。
 
 **There has been some confusion among users about what devices they own and their names. See [this](https://github.com/Plailect/Guide/wiki/Device-Info) page for images of each kind of 3DS.**
 

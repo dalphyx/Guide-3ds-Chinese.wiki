@@ -27,6 +27,8 @@ C（中国）, K（韩版）, T（台版）可以暂时切换到U（美版）, E
 
 本指南由我进行步骤总结确认后编写而成，软件开发由很多很好的folks在[#Cakey on Freenode](http://webchat.freenode.net/?channels=%23Cakey)完成。你可以到贡献页面查看所有对本指南有贡献的人，没有他们本指南将不会诞生。
 
+
+
 Sha256Sum | Zip File
 :---: | :---:
 <sub>5736ec8d40303b549f11c06b3811817531e17646a91ee2bb0d94afff69cf3a4e</sub> | <sub>2.1.0E(Full).zip</sub>

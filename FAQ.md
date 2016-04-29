@@ -14,50 +14,50 @@
   **A:** 本指南能完全使用免费软件和**(如果你的系统版本是10.6.0或10.7.0)**一个兼容游戏比如**([Ocarina of Time 3D](http://www.nintendo.com/games/detail/the-legend-of-zelda-ocarina-of-time-3d-3ds)加上[PowerSaves Pro](http://www.amazon.com/dp/B00IVJ1M7M/)或已破解的3DS两个中的一个)**或**([Cubic Ninja](http://www.amazon.com/dp/B004SG211I) (不需要额外操作就能使用))**或者**([Pokemon Super Mystery Dungeon](http://www.amazon.com/dp/B00YC7DZP4)加上[PowerSaves Pro](http://www.amazon.com/dp/B00IVJ1M7M/)或已破解的3DS两个中的一个)**来完成。   
     **注意: 如果你使借助游戏来破解，在10.6.0/10.7.0你必须使用游戏进入HomeBrew Launcher（HBL）而不是使用browserhax或menuhax。 当完成最初的9.2.0降级后，你就不再需要游戏来完成剩下的步骤了。**
 
-+ <a name="faq_risky" />**Q:** *How risky is hacking my console?*    
-  **A:** Bricks are now *basically* impossible unless you ignore/circumvent all safety checks.
++ <a name="faq_risky" />**Q:** 破解有多大风险？     
+  **A:** 现在变砖**基本上**不可能了，除非你忽略或者绕过了所有的安全性检查。
 
-+ <a name="faq_piracy" />**Q:** *Can I pirate games with this?*    
-  **A:** Yes.
++ <a name="faq_piracy" />**Q:** 我们在破解设备上使用盗版软件么？    
+  **A:** 可以。
 
-+ <a name="faq_piracy_online" />**Q:** *Can I play online with pirated games without getting banned?*    
-  **A:** If you installed the CIA file, you won't get banned. If you are using a flashcart, you might be.
++ <a name="faq_piracy_online" />**Q:** 我能玩联网的盗版软件而不被ban么？  
+  **A:** 如果你安装了CIA，你就不会被ban。如果你用flashcart，你可能就会被ban。
 
-+ <a name="faq_piracy_header" />**Q:** *Do I need this thing I heard about called a private header?*    
-  **A:** Those are only needed for flashcarts, not CIA installed games.
++ <a name="faq_piracy_header" />**Q:** 我需要一个叫私有头文件的东西么？     
+  **A:** 只有flashcarts需要私有头文件，CIA安装的游戏不需要。
 
-+ <a name="faq_homebrew" />**Q:** *Can I run awesome homebrew and emulators with this?*    
-  **A:** Yes! Custom Firmware not only enables the Homebrew Launcher, but it also will give you hacks on all versions, which means you keep it forever, even with updates.
++ <a name="faq_homebrew" />**Q:** 我能在破解设备上运行自制软件和模拟器么？     
+  **A:** 可以！A9LH自制固件不仅可以使用Homebrew Launcher（HBL）并且还给你一个全版本下的漏洞。这意味着你的设备将永远拥有这个漏洞，即便系统升级了。
 
-+ <a name="faq_regionfree" />**Q:** *Can I use this to play games from other regions?*    
-  **A:** Luma3DS supports Region Free patches, which enables users to install games from any region without any extra modification or steps.
++ <a name="faq_regionfree" />**Q:** 我能跨区玩游戏么？    
+  **A:** Luma3DS支持跨区，它可以让你不需要额外的调整就能安装任何区域的游戏。
 
-+ <a name="faq_arn2cakes" />**Q:** *How do I switch from the old guide to Updated SysNAND + CakesFW / Luma3DS?*    
-  **A:** Just restore your SysNAND from a pre-arm9loaderhax SysNAND backup and follow all of Part 5.
++ <a name="faq_arn2cakes" />**Q:** 我怎么从旧版本升级到SysNAND + CakesFW / Luma3DS？    
+  **A:** 只要从pre-arm9loaderhax SysNAND恢复SysNAND然后操作一遍Part 5。
 
-+ <a name="faq_updates" />**Q:** *Is it safe to update CFW SysNAND?*    
-  **A:** Yes, but if you are feeling apprehensive you can wait until there is confirmation it works.
++ <a name="faq_updates" />**Q:** 升级CFW SysNAND安全么？       
+  **A:** 安全，不过如果你担心的话可以等到完全确认安全后再升级。
 
-+ <a name="faq_support" />**Q:** *Where should I go for support?*    
-  **A:** For support, contact me or any other channel operator at [#3dshacks on Rizon IRC](https://qchat.rizon.net/?channels=3dshacks&uio=d4).
++ <a name="faq_support" />**Q:** 我该去哪里求助？    
+  **A:** 求助的话，联系我或者联系其他在[#3dshacks on Rizon IRC](https://qchat.rizon.net/?channels=3dshacks&uio=d4)的频道管理员。
 
-+ <a name="faq_le4gbsd" />**Q:** *Can I do this with a 4GB (or smaller) SD card?*    
-  **A:** You might be able to make do with 4GB, but any smaller is pushing it, because the emuNAND itself will take up about 1GB of your card and NAND backups are large. You may have to unmount your SD to transfer files to or from your computer more frequently than the guide instructs. Do so at your own risk.
++ <a name="faq_le4gbsd" />**Q:** 我能使用4GB以下大小的SD卡来进行A9LH破解么？      
+  **A:** 你可以使用4GB的卡，不过更小容量的就不推荐了。因为emuNAND本身就会占用将近1GB的空间，并且NAND的备份比较大。你可能需要频繁的把你SD卡上的文件传到电脑上，你自己想清楚风险后再做。
 
-+ <a name="faq_ge128gbsd" />**Q:** *Can I use a 128 GB (or larger) SD card?*    
-  **A:** Yes, but some users have reported slowdowns when using such large sizes. Note that you cannot format the card with exFAT; you need to format it with FAT32.
++ <a name="faq_ge128gbsd" />**Q:** 我能使用128GB或者更大的SD卡么？     
+  **A:** 可以，不过有些人报告说使用这么大的卡会很卡。注意这么大的卡你不能以exFAT来格式化，你需要以FAT32来格式化你的卡。
 
-+ <a name="faq_movesd" />**Q:** *How do I move to a new SD card at the end of this?*    
-  **A:** Just copy all the files to the new SD card.
++ <a name="faq_movesd" />**Q:** 破解完我怎么换张卡？   
+  **A:** 只要拷贝旧卡所有的文件到新卡就行。
 
-+ <a name="faq_NNID" />**Q:** *Can I keep my NNID?*    
-  **A:** If you start with an NNID and follow every step, you will end up keeping your NNID at the end.
++ <a name="faq_NNID" />**Q:** 我能继续使用NNID么？
+  **A:** 如果你破解开始时设备上有NNID，正确完成全部步骤破解成功后，最终你的设备还会保留破解开始时的NNID。
 
-+ <a name="faq_systransfer" />**Q:** *What about System Transfers?*    
-  **A:** Once you have completed the guide, you can system transfer to and from an arm9loaderhax'd 3DS or 2DS exactly like you would a regular stock console (you will lose any non-legitimate games/themes/DLC in the transfer; saves will stay even for games that are lost).
++ <a name="faq_systransfer" />**Q:** 系统传输会怎样？ 
+  **A:** 当你按照全部步骤成功完成破解，你可以和A9LH破解过的3DS或2DS互相传输就像和原生固件的设备传输一样（传输过程中不合法的游戏主题和DLC都会丢失，存档将会保留即便存档对应的游戏已经丢失）。
 
-+ <a name="faq_nopc" />**Q:** *Can I do this without a computer (e.g. an Android phone)?*    
-  **A:** You may be able to complete up to part 3 of the guide (getting emuNAND running). However, part 4 as of now requires a computer to inject FBI into Health & Safety.
++ <a name="faq_nopc" />**Q:** 没有电脑可以操作么 (比如身边有台安卓手机)？  
+  **A:** 你最多可以完成到part 3（让emuNAND运行）。然而，目前你需要电脑来完成part 4的FBI注入Health & Safety步骤。
 
-+ <a name="faq_problem" />**Q:** *Help! Something bad happened and now I cannot boot...*    
-  **A:** Please look at the [[troubleshooting guide|Troubleshooting]].
++ <a name="faq_problem" />**Q:** 求助！大事不好，我现在设备不能启动了！ 
+  **A:** 请看[[troubleshooting guide|Troubleshooting]]。

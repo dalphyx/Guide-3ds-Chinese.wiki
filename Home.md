@@ -1,6 +1,6 @@
 #### 请在操作前阅读完全部的介绍页面
 
-**在阅读这指南之前，你必须知道3DS破解的风险：每次你修改了你的系统，都有潜在的变砖可能性。虽然变砖概率很小，但还是有可能变砖，所以请确保你完全遵循指南来操作**
+**在阅读这指南之前，你必须知道3DS破解的风险：每次你修改了你的系统，都有潜在的变砖可能性。虽然变砖概率很小，但还是有可能变砖，所以请确保你完全遵循指南来操作。**
 
 This guide is designed to help a user take a completely unmodified 3DS from full stock
 firmware to arm9loaderhax powered custom firmware (which allows almost full control of the device for things such as installing software to the home menu).

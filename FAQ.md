@@ -59,5 +59,5 @@
 + <a name="faq_nopc" />**Q:** 没有电脑可以操作么 (比如身边有台安卓手机)？  
   **A:** 你最多可以完成到part 3（让emuNAND运行）。然而，目前你需要电脑来完成part 4的FBI注入Health & Safety步骤。
 
-+ <a name="faq_problem" />**Q:** 求助！大事不好，我现在设备不能启动了！ 
++ <a name="faq_problem" />**Q:** 求助！大事不好，我现在设备不能启动了！     
   **A:** 请看[[troubleshooting guide|Troubleshooting]]。

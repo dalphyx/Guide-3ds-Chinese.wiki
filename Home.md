@@ -1,11 +1,6 @@
-[Pour visiter ce tutoriel en français, cliquez ici (traduit par Ginkyway).](https://github.com/Ginkyway/Guide/wiki/Accueil)    
-[Para visitar este tutorial en Español, pulsa aquí (traducido por egarrote).](http://www.elotrolado.net/hilo_mega-tuto-instalar-arm9loaderhax-y-AuReiNand_2162112)    
-[Para visitar este tutorial em português, clique aqui (traduzido por HenryLeon e asaver).](https://github.com/HenryLeonheart/Guide_Portuguese/wiki)    
-[Para visitar este tutorial em Português Brasileiro, clique aqui (traduzido por Haagenti).](https://github.com/Haagenti/Guide-pt_BR/wiki)    
+#### 请在操作前阅读完全部的介绍页面
 
-#### Read all of the introductory pages before proceeding.
-
-**Before beginning the guide, you must know the risks of 3DS hacking: EVERY time you modify your system, there is always the potential for an UNRECOVERABLE brick. They're rare, but still a possibility so make sure you follow ALL directions EXACTLY.**
+**在阅读这指南之前，你必须知道3DS破解的风险：每次你修改了你的系统，都有潜在的变砖可能性。虽然变砖概率很小，但还是有可能变砖，所以请确保你完全遵循指南来操作**
 
 This guide is designed to help a user take a completely unmodified 3DS from full stock
 firmware to arm9loaderhax powered custom firmware (which allows almost full control of the device for things such as installing software to the home menu).

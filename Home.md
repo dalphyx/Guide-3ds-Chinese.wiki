@@ -2,9 +2,9 @@
 
 **在阅读这指南之前，你必须知道3DS破解的风险：每次你修改了你的系统，都有潜在的变砖可能性。虽然变砖概率很小，但还是有可能变砖，所以请确保你完全遵循指南来操作。**
 
-本指南是用来帮助用户来让完全没修改的3DS从使用完整原生固件变为使用基于arm9loaderhax的自制固件（自制固件几乎允许对设备拥有完全的控制权，能做到比如安装软件到桌面菜单等等）。
+本指南是用来帮助用户来让完全没修改的3DS从使用完整原生固件变为使用基于arm9loaderhax的自制固件（自制固件几乎允许对设备拥有完全的控制权，能做到比如安装软件到桌面菜单等操作）。
 
-**There has been some confusion among users about what devices they own and their names. See [this](https://github.com/Plailect/Guide/wiki/Device-Info) page for images of each kind of 3DS.**
+**使用者有时会对自己所拥有的设备和设备名称感到困惑。可以到[这里](https://github.com/Plailect/Guide/wiki/Device-Info)看下各种型号3DS的图片。**
 
 This guide will work on New 3DS, Old 3DS, and 2DS in the EUR, JAP, or USA regions on firmware 10.7.0 or below.
 

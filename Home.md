@@ -11,6 +11,7 @@
 本指南使用arm9loaderhax，一种能让我们获得毫秒级的启动时间和接近对系统拥有完全控制权的最新最好的自制固件。arm9loaderhax的效果和Wii平台的BootMii的效果类似。使用arm9loaderhax的好处有很多，所以建议在那些依赖旧软件的系统上使用本指南（比如menuhax或rxTools）。（我们在9.2.0的升级指南中使用rxTools因为其他工具不自己非常旧的软件版本。）
 
 本指南会带你进行以下步骤：
+
 1. 进入HomeBrew Launcher（HBL）
 1. 降级到9.2.0来使用已经在高版本被屏蔽的ARM9-kernel的漏洞
 1. 降级到2.1.0来获得设备唯一的OTP

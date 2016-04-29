@@ -25,7 +25,7 @@
 
 C（中国）, K（韩版）, T（台版）可以暂时切换到U（美版）, E（欧版）, 或J（日版），不过这操作超出了本指南的范畴。
 
-本指南由我进行步骤总结确认后编写而成，软件开发由很多很好的folks在[#Cakey on Freenode](http://webchat.freenode.net/?channels=%23Cakey)完成。你可以到贡献页面查看所有对本指南有贡献的人，没有他们本指南将不会诞生。
+本指南由[@Plailect](https://github.com/Plailect)进行步骤总结确认后编写而成，软件开发由很多很好的folks在[#Cakey on Freenode](http://webchat.freenode.net/?channels=%23Cakey)完成。你可以到贡献页面查看所有对本指南有贡献的人，没有他们本指南将不会诞生。
 
 
 

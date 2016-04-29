@@ -1,18 +1,18 @@
-+ <a name="faq_latestfw" />**Q:** *I am on the latest firmware version, is my device hackable?*    
-  **A:** Normally the answer is no, but at the time of writing the latest version (10.7.0) is hackable as long as you have a compatible game.
++ <a name="faq_latestfw" />**Q:** *我的固件版本是最新的, 我的设备能破解么？*    
+  **A:** 正常的回答是不行的，不过只要你有兼容的游戏，最新版本（10.7.0）是可以破解的。
 
-+ <a name="faq_updatecfw" />**Q:** *How do I update CakesFW / Luma3DS?*    
-  **A:** Usually you just have to copy the latest version to your SD card and overwrite the old version, although the release notes for each may contain additional instructions.
++ <a name="faq_updatecfw" />**Q:** *我怎么更新CakesFW和Luma3DS？*    
+  **A:** 通常你只要拷贝最新版本的文件到你的SD卡然后覆盖旧文件就行，不过这两个软件的更新日志可能会包含额外的操作步骤。
 
-+ <a name="faq_rednand" />**Q:** *What is the difference between RedNAND and EmuNAND?*    
-  **A:** RedNAND and EmuNAND are both different types of [NAND redirection](http://3dbrew.org/wiki/NAND_Redirection) with small differences in the way they are handled behind the scenes. The main advantage to using RedNAND instead of EmuNAND is that RedNAND will *always* use the smallest [NAND size](https://github.com/Plailect/Guide/wiki/NAND-Size) the device offers, regardless of the size of the SysNAND chip. For example, a New 3DS user with a 1.8GB internal NAND chip will only have to use 1.2GB for all RedNAND backups.
++ <a name="faq_rednand" />**Q:** *RedNAND和EmuNAND有什么不同？*
+  **A:** RedNAND和EmuNAND都是不同类型的[NAND redirection](http://3dbrew.org/wiki/NAND_Redirection)，不过二者背后的处理方式有些小区别。使用RedNAND替换EmuNAND最主要的好处在于不管SysNAND芯片的容量多大，RedNAND将*总是*使用设备提供的最小[NAND size](https://github.com/Plailect/Guide/wiki/NAND-Size)。比如， 一个拥有1.8GB内部NAND芯片的New 3DS用户只需要1.2GB来进行全部RedNAND 备份。
 
-+ <a name="faq_gatewaysky" />**Q:** *I heard about this thing I have to pay for (Gateway, Sky3DS, etc), is that something I need?*    
-  **A:** No. arm9loaderhax is a superior method of loading hax that runs early in boot and opens up the opportunity for things such as true custom firmware.
++ <a name="faq_gatewaysky" />**Q:** *我听说这些东西我需要花钱买（Gateway，Sky3DS等), 我需要这些么？*  
+    **A:** 不需要。 arm9loaderhax是一种更加高级的加载hax的方式，他能在设备启动初期就运行，并且带来很多可能性，比如加载真实的自制固件。
 
-+ <a name="faq_need" />**Q:** *What do I need to do this guide?*    
-  **A:** This guide can be completely done with free software and **(if you are on 10.6.0 or 10.7.0)** a compatible game such as **([Ocarina of Time 3D](http://www.nintendo.com/games/detail/the-legend-of-zelda-ocarina-of-time-3d-3ds) + either a [PowerSaves Pro](http://www.amazon.com/dp/B00IVJ1M7M/) or an already haxed 3DS)** OR **([Cubic Ninja](http://www.amazon.com/dp/B004SG211I) (works without any extras))** OR **([Pokemon Super Mystery Dungeon](http://www.amazon.com/dp/B00YC7DZP4) + either a [PowerSaves Pro](http://www.amazon.com/dp/B00IVJ1M7M/) or an already haxed 3DS)**    
-    *Note: If you are using a game for hacks, you will need to enter HomeBrew Launcher using it instead of browserhax or menuhax while on 10.6.0/10.7.0. After completing the initial 9.2.0 downgrade, you no longer need the game to complete the rest of the guide.*
++ <a name="faq_need" />**Q:** *我需要准备什么来完成此指南*    
+  **A:** 本指南能完全使用免费软件和**(如果你的系统版本是10.6.0或10.7.0)**一个兼容游戏比如**([Ocarina of Time 3D](http://www.nintendo.com/games/detail/the-legend-of-zelda-ocarina-of-time-3d-3ds)加上[PowerSaves Pro](http://www.amazon.com/dp/B00IVJ1M7M/)或已破解的3DS两个中的一个)**或**([Cubic Ninja](http://www.amazon.com/dp/B004SG211I) (不需要额外操作就能使用))**或者**([Pokemon Super Mystery Dungeon](http://www.amazon.com/dp/B00YC7DZP4)加上[PowerSaves Pro](http://www.amazon.com/dp/B00IVJ1M7M/)或已破解的3DS两个中的一个)**来完成。
+    *注意: 如果你使借助游戏来破解，在10.6.0/10.7.0你必须使用游戏进入HomeBrew Launcher（HBL）而不是使用browserhax或menuhax。 当完成最初的9.2.0降级后，你就不再需要游戏来完成剩下的步骤了。*
 
 + <a name="faq_risky" />**Q:** *How risky is hacking my console?*    
   **A:** Bricks are now *basically* impossible unless you ignore/circumvent all safety checks.

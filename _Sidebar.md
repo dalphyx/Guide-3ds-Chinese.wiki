@@ -1,5 +1,5 @@
 [首页](https://github.com/dalphyx/Guide-3ds-Chinese/wiki)    
-[FAQ](https://github.com/dalphyx/Guide-3ds-Chinese/wiki/FAQ)    
+[FAQ（经常提出的问题）](https://github.com/dalphyx/Guide-3ds-Chinese/wiki/FAQ)    
 [故障解决](https://github.com/dalphyx/Guide-3ds-Chinese/wiki/%E6%95%85%E9%9A%9C%E8%A7%A3%E5%86%B3)    
 **[开始](https://github.com/dalphyx/Guide-3ds-Chinese/wiki/%E5%BC%80%E5%A7%8B)**
 

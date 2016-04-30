@@ -54,6 +54,6 @@
 21. 打开EmuNAND9 **（有时可能需要你多试几次）**
 22. 进入EmuNAND Manager Options，然后备份SysNAND到`sysNAND.bin`文件
 23. 在主菜单按select键弹出你的SD卡
-24. 把SD卡插入电脑，拷贝SD卡上的`sysNAND.bin`文件到一个安全的地方并备份到多个地方，之后如果操作不当的话，这个备份将会拯救你的砖机**（你的`sysNAND.bin`备份文件大小应该匹配[这个页面](https://github.com/Plailect/Guide/wiki/NAND-Size)里所列出的数据。如果不匹配，你应该删掉这个`sysNAND.bin`并重新制作一个新的`sysNAND.bin`备份文件）**
+24. 把SD卡插入电脑，拷贝SD卡上的`sysNAND.bin`文件到一个安全的地方并备份到多个地方，之后如果操作不当的话，这个备份将会拯救你的砖机**（你的`sysNAND.bin`备份文件大小应该匹配[这个页面](https://github.com/dalphyx/Guide-3ds-Chinese/wiki/NAND%E6%96%87%E4%BB%B6%E5%A4%A7%E5%B0%8F)里所列出的数据。如果不匹配，你应该删掉这个`sysNAND.bin`并重新制作一个新的`sysNAND.bin`备份文件）**
 25. 如果你的`sysNAND.bin`确认备份好了，你可以删除SD卡上的`sysNAND.bin`文件
 26. 把SD卡插入3DS，然后按Start键重启设备

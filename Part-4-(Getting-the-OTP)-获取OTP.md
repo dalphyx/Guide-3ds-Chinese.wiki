@@ -94,12 +94,12 @@ If you have an existing EmuNAND, you can follow this part without switching to R
 ##### 板块III - 获取OTP
 
 **(在2DS2.1.0版本中，屏幕被拉伸是正常的)**   
-1. 在你的3DS上打开`http://dukesrg.github.io/2xrsa.html?arm11.bin` 这个链接
-2. 之后会运行OTPHelper，然后选择"Dump otp.bin (0x100)"选项
-3. 在主菜单按Select键弹出SD卡
-4. 把SD卡插入电脑，然后把SD卡上的`otp.bin`文件拷贝到电脑上安全的地方
-5. 确认 `otp.bin`文件的大小是235字节（bytes）
-6. 备份你的 `otp.bin`文件到多个地方（比如网盘）
+1. 在你的3DS上打开`http://dukesrg.github.io/2xrsa.html?arm11.bin` 这个链接  
+2. 之后会运行OTPHelper，然后选择"Dump otp.bin (0x100)"选项  
+3. 在主菜单按Select键弹出SD卡  
+4. 把SD卡插入电脑，然后把SD卡上的`otp.bin`文件拷贝到电脑上安全的地方  
+5. 确认 `otp.bin`文件的大小是235字节（bytes）  
+6. 备份你的 `otp.bin`文件到多个地方（比如网盘）  
 
 ##### 板块IV - 恢复系统
 1. 拷贝你在板块I中备份的 `sysNAND_original.bin`文件到你的SD卡根目录

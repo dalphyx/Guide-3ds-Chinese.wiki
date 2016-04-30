@@ -8,30 +8,29 @@ Since version 3.0, the OTP is locked out early in sysNAND boot. There is a New 3
 
 If you have an existing EmuNAND, you can follow this part without switching to RedNAND by following all RedNAND steps as if they said EmuNAND.
 
-More info [here](https://github.com/Plailect/Guide/wiki/OTP-Info) and [here](https://3dbrew.org/wiki/OTP_Registers).
+更多相关信息在[这里](https://github.com/Plailect/Guide/wiki/OTP-Info) 和[这里](https://3dbrew.org/wiki/OTP_Registers).
 
-**Your RedNAND MUST be the same region as your SysNAND or you will BRICK. If you have changed your RedNAND region, you MUST create a NEW RedNAND or you will BRICK.**
+**你的RedNAND区域必须和你的SysNAND区域一样，否则你的设备会变砖。如果你已经改了RedNAND的区域了，你必须重新制作一个新的RedNAND ，否则你的设备会变砖**
 
-**You MUST downgrade with the correct pack for your console region or you will BRICK.**
+**你必须用对应你设备和区域的正确安装包来降级，否则你的设备会变砖**
 
-#### What you need
+#### 需求
 
-* A working RedNAND and CFW (you should have gotten this with Part 3)
-* The latest release of [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases)
-* The latest release of [PlaiSysUpdater](https://github.com/Plailect/PlaiSysUpdater/releases/)
-* The latest release of [TinyFormat](https://github.com/javimadgit/TinyFormat/releases)
-* The latest release of [OTPHelper](https://github.com/d0k3/OTPHelper/releases/)
-* The latest release of [FBI](https://github.com/Steveice10/FBI/releases/)
-* The latest version of [Universal Inject Generator](https://github.com/d0k3/Universal-Inject-Generator/archive/master.zip)
-* The 2.1.0 firmware zip file for your device and region:
+* 一个可用的RedNAND和CFW （你应该在Part 3中得到这两个东西了）
+* 最新版[Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases)
+* 最新版[PlaiSysUpdater](https://github.com/Plailect/PlaiSysUpdater/releases/)
+* 最新版[TinyFormat](https://github.com/javimadgit/TinyFormat/releases)
+* 最新版[OTPHelper](https://github.com/d0k3/OTPHelper/releases/)
+* 最新版[FBI](https://github.com/Steveice10/FBI/releases/)
+* 最新版[Universal Inject Generator](https://github.com/d0k3/Universal-Inject-Generator/archive/master.zip)
+* 一份对应你设备和区域的2.1.0的固件压缩包：
  +    [New 3DS / Old 3DS or 2DS 2.1.0 - EUR](https://mega.nz/#!MhcxXJKA!xcx62RvFiu7oKzCveqxUlDX1icv9UI-7BB1MoiWfn-Q) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDajdOM1QyQlhjRUk/view?usp=sharing))    
  +    [New 3DS / Old 3DS or 2DS 2.1.0 - JAP](https://mega.nz/#!Ix9Fnb6Q!33ujhZnFLL48aY6mE_jEXuMFtCB7cugdg1eRH1geK94) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDYzBIckVEcW5IcW8/view?usp=sharing))   
  +    [New 3DS / Old 3DS or 2DS 2.1.0 - USA](https://mega.nz/#!EpExwB6K!jfMSznN3_aT14N7LyM_BDBonBQz0mQTs0fx5pURoneU) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDWWtBODVzQWxpZ3c/view?usp=sharing))    
 
-#### Instructions
+#### 步骤
 
-##### Section I - Prep Work
-
+##### 板块I - 准备工作
 1. **Right now is a good time to use a [save manager](https://github.com/meladroit/svdt/releases) to backup any saves you care about (do steps 10 - 18 then install the [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases) CIA)**
 1. Copy both the `OTPHelper` folder from the OTPHelper zip and the `Decrypt9WIP` folder from the Decrypt9 zip to the `/3ds/` folder on your SD card
 2. Copy `PlaiSysUpdater.cia` from the PlaiSysUpdater zip, `TinyFormat.cia` from the TinyFormat zip, and `arm11.bin` and `arm9.bin` from the OTPHelper zip to the root of your SD card
@@ -71,7 +70,7 @@ More info [here](https://github.com/Plailect/Guide/wiki/OTP-Info) and [here](htt
 19. Launch the Health and Safety Application (which is now FBI)
 20. Navigate to `PlaiSysUpdater.cia` and press A to install
 
-##### Section II - Downgrading
+##### 板块II - 降级
 26. Reboot into SysNAND, then get into the Homebrew Launcher through the entrypoint of your choice
 27. Open OTPHelper, then go to "NAND Backup and Restore", then select the "EmuNAND Backup" option
 28. Backup your RedNAND to `emuNAND_formatted.bin`
@@ -92,21 +91,20 @@ More info [here](https://github.com/Plailect/Guide/wiki/OTP-Info) and [here](htt
 36. Reboot
 37. If you get a black screen, boot with the SD card remove then reinsert when you see the home menu. If this fails, [follow this troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_sys_down)
 
-##### Section III - Getting the OTP
+##### 板块III - 获取OTP
 
-*(On 2DS at 2.1.0, the screen being stretched is normal)*
+**(在2DS2.1.0版本中，屏幕被拉伸是正常的)**
+1. 在你的3DS上打开`http://dukesrg.github.io/2xrsa.html?arm11.bin` 这个链接
+2. 之后会运行OTPHelper，然后选择"Dump otp.bin (0x100)"选项
+3. 在主菜单按Select键弹出SD卡
+4. 把SD卡插入电脑，然后把SD卡上的`otp.bin`文件拷贝到电脑上安全的地方
+5. 确认 `otp.bin`文件的大小是235字节（bytes）
+6. 备份你的 `otp.bin`文件到多个地方（比如网盘）
 
-1. Go to `http://dukesrg.github.io/2xrsa.html?arm11.bin` on your 3DS
-2. OTPHelper will launch, then select the "Dump otp.bin (0x100)" option
-3. Press Select on the main menu to eject your SD card
-4. Put your SD card in your computer, then copy over `otp.bin` to a safe folder on your computer.		
-10. Ensure that `otp.bin` is 256 bytes
-11. Backup `otp.bin` to multiple locations (such as online file storage)
-
-##### Section IV - Restoring the System
-2. Copy your `sysNAND_original.bin` backup from Section I to the root of your SD card
-2. Reinsert your SD card into your 3DS then press B to return to the main menu
-3. Go to "NAND Backup & Restore"
-4. Restore SysNAND from `sysNAND_original.bin`
-5. Cross your fingers
-6. Reboot!
+##### 板块IV - 恢复系统
+1. 拷贝你在板块I中备份的 `sysNAND_original.bin`文件到你的SD卡根目录
+2. 把SD卡插入3DS，然后按B键返回到主菜单
+3. 选到"NAND Backup & Restore"
+4. 选择从`sysNAND_original.bin`恢复你的SysNAND 
+5. 撸一管
+6. 重启设备

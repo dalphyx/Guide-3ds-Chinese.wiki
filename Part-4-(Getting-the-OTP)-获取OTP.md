@@ -93,7 +93,7 @@ If you have an existing EmuNAND, you can follow this part without switching to R
 
 ##### 板块III - 获取OTP
 
-**(在2DS2.1.0版本中，屏幕被拉伸是正常的)**
+**(在2DS2.1.0版本中，屏幕被拉伸是正常的)**   
 1. 在你的3DS上打开`http://dukesrg.github.io/2xrsa.html?arm11.bin` 这个链接
 2. 之后会运行OTPHelper，然后选择"Dump otp.bin (0x100)"选项
 3. 在主菜单按Select键弹出SD卡

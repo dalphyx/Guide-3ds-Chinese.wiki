@@ -6,7 +6,7 @@
 
 [OTP Info](https://github.com/Plailect/Guide/wiki/OTP-Info)    
 [NAND文件大小](https://github.com/dalphyx/Guide-3ds-Chinese/wiki/NAND%E6%96%87%E4%BB%B6%E5%A4%A7%E5%B0%8F)    
-[Device Info](https://github.com/Plailect/Guide/wiki/Device-Info)    
+[设备信息](https://github.com/dalphyx/Guide-3ds-Chinese/wiki/%E8%AE%BE%E5%A4%87%E4%BF%A1%E6%81%AF)    
 
 
 [Part 1 - Homebrew](https://github.com/Plailect/Guide/wiki/Part-1-(Homebrew))    

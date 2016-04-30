@@ -4,7 +4,7 @@
 
 本指南是用来帮助用户来让完全没修改的3DS从使用完整原生固件变为使用基于arm9loaderhax的自制固件（自制固件几乎允许对设备拥有完全的控制权，能做到比如安装软件到桌面菜单等操作）。
 
-**使用者有时会对自己所拥有的设备和设备名称感到困惑。可以到[这里](https://github.com/Plailect/Guide/wiki/Device-Info)看下各种型号3DS的图片。**
+**使用者有时会对自己所拥有的设备和设备名称感到困惑。可以到[这里](https://github.com/dalphyx/Guide-3ds-Chinese/wiki/%E8%AE%BE%E5%A4%87%E4%BF%A1%E6%81%AF)看下各种型号3DS的图片。**
 
 本指南适用于欧版美版日版的10.7.0及以下的New 3DS, Old 3DS和2DS。
 

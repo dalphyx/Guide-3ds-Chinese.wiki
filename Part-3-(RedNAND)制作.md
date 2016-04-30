@@ -6,7 +6,7 @@
 
 RedNAND，因为完全和你的SysNAND分离，所以可以任意升级到最新版本，以便你可以在破解的系统上玩全部的游戏。
 
-**不幸的是，RedNAND有它自己的一些[缺点](https://www.reddit.com/r/3dshacks/comments/49qj9w/arm9loaderhax_if_you_dont_like_sysnand_permahax/d0ud80d)，这也就是为什么我们仅仅在**配置arm9loaderhax和CFW SysNAND之前需要安全地获取我们的OTP**的这个步骤中使用RedNAND，因为它更高级。**
+不幸的是，RedNAND有它自己的一些[缺点](https://www.reddit.com/r/3dshacks/comments/49qj9w/arm9loaderhax_if_you_dont_like_sysnand_permahax/d0ud80d)，这也就是为什么我们仅仅在**配置arm9loaderhax和CFW SysNAND之前需要安全地获取我们的OTP**的这个步骤中使用RedNAND，因为它更高级。
 
 这部分将会指导你安装RedNAND和CFW（自定义固件）到你的SD卡和设备中，然后格式化其中一个NAND来解除他们之间的关系。
 

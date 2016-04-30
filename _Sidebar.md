@@ -1,6 +1,6 @@
-[Home](https://github.com/dalphyx/Guide-3ds-Chinese/wiki)    
+[首页](https://github.com/dalphyx/Guide-3ds-Chinese/wiki)    
 [FAQ](https://github.com/dalphyx/Guide-3ds-Chinese/wiki/FAQ)    
-[Troubleshooting](https://github.com/Plailect/Guide/wiki/Troubleshooting)    
+[故障解决](https://github.com/dalphyx/Guide-3ds-Chinese/wiki/%E6%95%85%E9%9A%9C%E8%A7%A3%E5%86%B3)    
 **[Get Started](https://github.com/Plailect/Guide/wiki/Get-Started)**
 
 

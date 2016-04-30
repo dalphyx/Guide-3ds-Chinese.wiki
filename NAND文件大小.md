@@ -1,10 +1,10 @@
-A valid NAND backup should be one of the following sizes.    
+一个合法有效的NAND备份文件应该是下表尺寸中的一个： 
 
-**Your backup should match one of the sizes on this page; if it does not, you should delete it and make a new one!**
+**你的备份文件应该匹配到本页面所示的某个尺寸大小，如果没有，你应该删掉这个备份文件重新生成新的备份文件！!**
 
-The brand name refers to the manufacturer of the NAND chip in your device, **not** your SD card. 
+下表出现的品牌厂商名是你设备NAND芯片的生产厂商的名字，**不是**你的SD生产商名字
 
-**https://github.com/Plailect/Guide/wiki/FAQ#faq_rednand**
+**https://github.com/dalphyx/Guide-3ds-Chinese/wiki/FAQ#faq_rednand**
 
 ##2DS:    
 

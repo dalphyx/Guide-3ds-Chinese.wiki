@@ -1,6 +1,7 @@
-**If you somehow get yourself stuck on 2.1.0, read all information on [this](https://github.com/Plailect/Guide/wiki/3DS-Stuck-(2.1.0-Without-Functional-Browser)) page before attempting anything. It could save you from a brick!**
+**如果你卡在了2.1.0这里，在进行任何操作之前请阅读这个[页面](https://github.com/Plailect/Guide/wiki/3DS-
+Stuck-(2.1.0-Without-Functional-Browser))的全部信息。这可能会帮你拯救一个砖机**
 
-The OTP is a console unique region from which console specific keys seem to be derived, although it is unknown how.
+OTP是一块设备独特区域，从这个区域中可以获得设备独特的字段，虽然方法还是未知的。
 
 The OTP is a requirement to use arm9loaderhax, which gets you, among other things, 100% boot rate, RedNAND boot speed almost as fast as regular sysNAND (using something like CakesFW or Luma3DS), and very early Arm9 access. In the future, this will allow for running things like Decrypt9 to unbrick yourself without a hardmod and other awesome tools.
 

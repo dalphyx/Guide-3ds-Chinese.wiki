@@ -46,7 +46,7 @@
 13. 如果你安装前就报错，重启再试试（可能要试好几次）
 14. 如果你安装过程中报错了，请看之前的妖机相关的内容
 15. 如果你在 "Rebooting in 10 seconds"这行字这里卡住了十秒钟以上的时间，可以安全重启
-16. 如果你降级后黑屏了 [看看这个故障解决](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_sys_down)
+16. 如果你降级后黑屏了 [看看这个故障解决](https://github.com/dalphyx/Guide-3ds-Chinese/wiki/%E6%95%85%E9%9A%9C%E8%A7%A3%E5%86%B3#ts_sys_down)
 17. 当你已经正确重启设备了，随便更换一个主题然后再更改回来，这步会把老版本的menuhax移除
 18. 重新使用browserhax和HBL安装menuhax （你没必要重新设置，只要在menuhax_manager里直接点安装就行）
 19. 到系统设置里查看一下，此时你的系统应该是9.2.0

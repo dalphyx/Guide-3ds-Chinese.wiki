@@ -9,7 +9,7 @@
 [设备信息](https://github.com/dalphyx/Guide-3ds-Chinese/wiki/%E8%AE%BE%E5%A4%87%E4%BF%A1%E6%81%AF)    
 
 
-[Part 1 (Homebrew) 自制软件](https://github.com/dalphyx/Guide-3ds-Chinese/wiki/Part-1-(Homebrew)-%E8%87%AA%E5%88%B6%E8%BD%AF%E4%BB%B6)    
+[Part 1 - Homebrew 自制软件](https://github.com/dalphyx/Guide-3ds-Chinese/wiki/Part-1-(Homebrew)-%E8%87%AA%E5%88%B6%E8%BD%AF%E4%BB%B6)    
 [Part 2 - Downgrading](https://github.com/Plailect/Guide/wiki/Part-2-(Downgrading))    
 [Part 3 - RedNAND](https://github.com/Plailect/Guide/wiki/Part-3-(RedNAND))    
 [Part 4 - Getting the OTP](https://github.com/Plailect/Guide/wiki/Part-4-(Getting-the-OTP))    

@@ -32,7 +32,7 @@ Homebrew Launcher（自制系统启动器，一般简称为HBL）有许多不同
 11. 按A键来安装（Press A to install），安装期间可能会显示一些错误信息，不过只要最后看到"Success" 就没事
 12. 回到menuhax_manager主菜单，然后选择"Configure/check haxx trigger..."
 13. 按A键继续，然后选择"Type1"
-14. 按住方向键，然后点击触摸屏，本指南推荐你使用这个按键（指点击触摸屏）因为他不会和后续使用的工具相冲突
+14. 按住方向键down，然后点击触摸屏，本指南推荐你使用这个按键（指点击触摸屏）因为他不会和后续使用的工具相冲突
 15. 回到menuhax_manager主菜单，按B按键，然后按Start键返回到HBL
 16. 使用start键重启设备
-17. 你现在可以在系统启动时按住方向键来运行自制程序菜单（homebrew menu）了
+17. 你现在可以在系统启动时按住方向键down来运行自制程序菜单（homebrew menu）了

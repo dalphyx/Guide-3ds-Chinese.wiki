@@ -36,7 +36,7 @@ RedNAND，因为完全和你的SysNAND分离，所以可以任意升级到最新
 12. 把SD卡插入电脑，把之前第五步备份在电脑的文件全部拷贝回去
 13. 把SD插入3DS，然后按Start键重启设备
 14. 根据实际情况选一种方法启动HBL
-15. 打开Luma3DS
+15. 启动Luma3DS
 16. 激活"Show current NAND in System Settings"选项
 17. 按Start键来启动RedNAND （如果你想启动RedNAND你每次都需要从HBL启动Luma3DS）
 18. 如果你进入桌面菜单了，说明你成功启动RedNAND了
